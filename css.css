@@ -1,0 +1,49 @@
+body {
+    background-color: #ffffff;
+    color: aliceblue;
+    /*Aligning - VERY NECESSARSLIEGH*/
+    align-items: center;
+    align-content: center;
+    align-self: center;
+    alignment-baseline: alphabetic;
+    align-tracks: auto;
+    box-align: center;
+    text-align: center;
+    text-align-last: center;
+    ruby-align: center;
+    vertical-align: auto;
+    -ms-ime-align: auto;
+    -moz-box-align: center;
+    -ms-flex-align: center;
+    -ms-text-align-last: center;
+    -moz-text-align-last: center;
+    scroll-snap-align: auto;
+    -webkit-box-align: center;
+    -ms-grid-row-align: center;
+    -ms-flex-item-align: center;
+    initial-letter-align: center;
+    -ms-grid-column-align: center;
+}
+
+.logo-spanmid{
+    width: 900px;
+}
+
+.btn {
+    border: none;
+    background-color: inherit;
+    padding: 14px 28px;
+    font-size: 16px;
+    cursor: pointer;
+    display: inline-block;
+  }
+  
+/* Blue */
+.btn {
+    color: dodgerblue;
+}
+
+.btn:hover {
+    background: #2196F3;
+    color: white;
+}
