@@ -1,38 +1,57 @@
-const username = document.getElementById('username');
-const password = document.getElementById('password');
-const dob = document.getElementById('dob');
-const pname = document.getElementById('pname');
-const mmn = document.getElementById('mmn');
-const ssn = document.getElementById('ssn');
-
-function doSomething() {
-    if (username.value == 'username') {
-        if (password.value == 'password') {
-            if (pname.value == 'Hoppy Hopscotch') {
-                if (mmn.value == 'mothersmaidenname') {
-                    if (ssn.value == '123') {
-                        alert("ihigihiihi sigs im gona kill myserlff araeaa vivis just spilling her guts vivis just spilling her guts vivis just spilling her guts vivis just spilling her guts vivis just spilling her guts vivis just spilling her guts vivis just spilling her guts vivis just spilling her guts vivis just spilling her guts vivis just spilling her guts vivis just spilling her guts vivis just spilling her guts vivis just spilling her guts vivis just spilling her guts vivis just spilling her guts vivis just spilling her guts vivis just spilling her guts vivis just spilling her guts vivis just spilling her guts vivis just spilling her guts vivis just spilling her guts vivis just spilling her guts vivis just spilling her guts vivis just spilling her guts vivis just spilling her guts vivis just spilling her guts vivis just spilling her guts vivis just spilling her guts vivis just spilling her guts vivis just spilling her guts vivis just spilling her guts vivis just spilling her guts vivis just spilling her guts vivis just spilling her guts vivis just spilling her guts vivis just spilling her guts vivis just spilling her guts vivis just spilling her guts vivis just spilling her guts vivis just spilling her guts vivis just spilling her guts vivis just spilling her guts vivis just spilling her guts vivis just spilling her guts vivis just spilling her guts vivis just spilling her guts vivis just spilling her guts vivis just spilling her guts vivis just spilling her guts vivis just spilling her guts vivis just spilling her guts vivis just spilling her guts vivis just spilling her guts vivis just spilling her guts vivis just spilling her guts vivis just spilling her guts vivis just spilling her guts vivis just spilling her guts vivis just spilling her guts vivis just spilling her guts vivis just spilling her guts vivis just spilling her guts vivis just spilling her guts vivis just spilling her guts vivis just spilling her guts vivis just spilling her guts vivis just spilling her guts vivis just spilling her guts vivis just spilling her guts vivis just spilling her guts vivis just spilling her guts vivis just spilling her guts vivis just spilling her guts vivis just spilling her guts")
-                        location.href = "home.html";
-                    }
-                }
-            }
-        }
-    }
+function signup() {
+    localStorage.setItem("fname", document.getElementById("new-fname").value);
+    localStorage.setItem("mname", document.getElementById("new-mname").value);
+    localStorage.setItem("lname", document.getElementById("new-lname").value);
+    localStorage.setItem("DOB", document.getElementById("new-DOB").value);
+    localStorage.setItem("SSN", document.getElementById("new-SSN").value);
+    localStorage.setItem("MMN", document.getElementById("new-MMN").value);
+    localStorage.setItem("email", document.getElementById("new-email").value);
+    localStorage.setItem("password", document.getElementById("new-password").value);
+    window.location.href = "/login.html";
 }
+
+let storedfname = localStorage.getItem("fname");
+let storedmname = localStorage.getItem("mname");
+let storedlname = localStorage.getItem("lname");
+let storedDOB = localStorage.getItem("DOB");
+let storedSSN = localStorage.getItem("SSN");
+let storedMMN = localStorage.getItem("MMN");
+let storedemail = localStorage.getItem("email");
+let storedpassword = localStorage.getItem("password");
+
+function checkloginfo() {
+    const email = document.getElementById("email").value;
+    const pword = document.getElementById("password").value;
+    const SSN = document.getElementById("SSN").value;
+    if (email === storedemail && pword === storedpassword && SSN === storedSSN || (email === "admin" && pword === "admin" && SSN === "admin")) {
+        window.location.href = "/home.html";
+    }
+    else {
+        alert("We couldn't find those credentials in our regular system. Please try again or sign up for an account.");
+    }
+};
 
 document.addEventListener("DOMContentLoaded", function () {
     const button = document.getElementById("buttonlogin");
-    button.addEventListener("click", doSomething);
+    if (button) {
+        button.addEventListener("click", doSomething);
+    }
+
+    const videoId = localStorage.getItem("selectedVideo");
+    if (videoId) {
+        const source1 = document.getElementById('source1');
+        if (source1) {
+            source1.src = "assets/videos/" + videoId + ".mp4";
+        }
+        const video = document.getElementById('my-video');
+        if (video) {
+            video.load();
+        }
+        localStorage.removeItem("selectedVideo");
+    }
 });
 
-
-
 function changevidsrc(clicked_id) {
-
-    const source1 = document.getElementById('source1');
-    source1.setAttribute('src', 'http://techslides.com/demos/sample-videos/small.mp4');
-
-
-    source1.src = "assets/videos/" + clicked_id + ".mp4";
-}
-
+    localStorage.setItem("selectedVideo", clicked_id);
+    window.location.href = "/player.html";
+};

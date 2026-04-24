@@ -1,6 +1,6 @@
-body {
+.indexbody {
     background-color: #ffffff;
-    color: aliceblue;
+    color: rgb(0, 0, 0);
     /*Aligning - VERY NECESSARSLIEGH*/
     align-items: center;
     align-content: center;
@@ -55,4 +55,108 @@ body {
 .video-js {
     width: 100%; 
     height: 100%;
+}
+
+
+
+/* Page with all the frickin videos n shi */
+
+.homebody {
+    background-color: rgb(65, 138, 255);
+
+}
+
+.homebody p {
+    margin-left: 10px;
+    font-size: 35px;
+    font-family: "Google Sans Flex";
+}
+
+.thumb {
+    width: 225px;
+    height: 350px;
+}
+
+#logohome {
+    margin: 0;
+    margin-left: 0;
+    margin-top: 0;
+    margin-left: 0;
+    padding-left: 0;
+    padding-right: 0;
+    top: 0%;
+    left: 0%;
+    align-items: center;
+    align-content: center;
+    align-self: center;
+    alignment-baseline: alphabetic;
+    box-align: center;
+    text-align: center;
+    text-align-last: center;
+    ruby-align: center;
+    vertical-align: auto;
+    -ms-ime-align: auto;
+    -moz-box-align: center;
+    -ms-flex-align: center;
+    -ms-text-align-last: center;
+    -moz-text-align-last: center;
+    scroll-snap-align: auto;
+    -webkit-box-align: center;
+    -ms-grid-row-align: center;
+    -ms-flex-item-align: center;
+    initial-letter-align: center;
+    -ms-grid-column-align: center;
+    border-bottom-style: solid; 
+    width: 100%;
+    background-color: rgb(82, 82, 82);
+}
+
+
+/* The account container */
+
+.account-body {
+    font-family: "Google Sans Flex";
+     align-items: center;
+    align-content: center;
+    align-self: center;
+    box-align: center;
+    text-align: center;
+    text-align-last: center;
+    ruby-align: center;
+    vertical-align: auto;
+    -ms-ime-align: auto;
+    -moz-box-align: center;
+    -ms-flex-align: center;
+    -ms-text-align-last: center;
+    -moz-text-align-last: center;
+    scroll-snap-align: auto;
+    -webkit-box-align: center;
+    -ms-grid-row-align: center;
+    -ms-flex-item-align: center;
+    initial-letter-align: center;
+    -ms-grid-column-align: center;
+}
+
+.account-container button {
+    background-color: none;
+    border: none;
+    text-decoration: none;
+    color: black;
+    font-size: 75px;
+}
+
+.account-container a {
+    background-color: none;
+    border: none;
+    text-decoration: none;
+    color: black;
+    align-items: center;
+    align-content: center;
+    align-self: center;
+    font-size: 75px;
+}
+
+.category {
+    overflow: auto;
+    white-space: nowrap;
 }
